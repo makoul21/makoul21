@@ -1,7 +1,3 @@
-## Hi there 👋
-
-<!--
-**makoul21/makoul21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 # 💫 About Me:
 👋 Hi, I'm Marina<br>Aspiring Computational Economist | Economics & CS @ University of Cyprus<br><br>I specialize in the intersection of Economic Theory and Econometrics, with a focus on how technological shifts like automation impact labor market inequalities. I am currently preparing for a Master in Economic Analysis.<br><br>🔭 Current Research: "Technology, Automation and Inequality: An Econometric and Machine Learning Forecasting Comparison."<br><br>💻 Tech Stack: Python (NumPy, Pandas, Scikit-Learn), R (Tidyverse, Plm), Stata, and Julia.<br><br>📉 Interests: Causal Inference, Macro-Labor Dynamics, and Computational Modeling.<br><br>🎓 Goal: Bridging structural economic models with high-dimensional data environments.
